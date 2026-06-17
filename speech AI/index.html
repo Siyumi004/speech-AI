@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Speech to Notes Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎤 Speech-to-Notes Simulator</h1>
+        <p>Convert lecture speech text into clean study notes</p>
+    </header>
+
+    <main>
+        <section class="input-section">
+            <h2>Paste Lecture Speech</h2>
+            <textarea id="speechInput" placeholder="Paste lecture speech text here..."></textarea>
+
+            <div class="buttons">
+                <button onclick="generateNotes()">Generate Notes</button>
+                <button onclick="clearText()">Clear</button>
+            </div>
+        </section>
+
+        <section class="output-section">
+            <h2>Generated Notes</h2>
+            <div id="notesOutput"></div>
+
+            <div class="buttons">
+                <button onclick="copyNotes()">Copy Notes</button>
+                <button onclick="saveNotes()">Save Notes</button>
+            </div>
+        </section>
+
+        <section class="saved-section">
+            <h2>Saved Notes</h2>
+            <ul id="savedNotesList"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Frontend Only | HTML • CSS • JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
